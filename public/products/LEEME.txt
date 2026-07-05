@@ -1,0 +1,9 @@
+Coloca aquí las imágenes propias de los productos.
+
+Para Crunchyroll guarda las dos ilustraciones con estos nombres exactos:
+
+  - crunchyroll-perfil.png   -> imagen del Pepe Gojo (producto "Perfil x 30 días")
+  - crunchyroll-cuenta.png   -> imagen del grupo Akatsuki (producto "Cuenta Completa")
+
+Si prefieres usar .jpg, guárdalas como .jpg y avísame para cambiar la ruta
+en src/data/catalog.js (o cámbiala tú mismo en la opción "image").

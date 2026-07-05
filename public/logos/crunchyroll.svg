@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Crunchyroll">
+  <rect width="100" height="100" fill="#f47521"/>
+  <path d="M50 18 a32 32 0 1 0 28 47 a26 26 0 1 1 -28 -41 a32 32 0 0 0 0 -6 Z" fill="#ffffff"/>
+  <circle cx="63" cy="37" r="5.5" fill="#f47521"/>
+</svg>
