@@ -76,7 +76,7 @@ export default function ProductCard({ product, index = 0 }) {
         <div className="flex items-end justify-between pt-1">
           <div className="flex items-baseline gap-2">
             <span className="font-display text-2xl font-extrabold text-gradient">
-              {free ? (soldOut ? "—" : "Gratis") : `S/ ${price}`}
+              {product.priceText ? product.priceText : free ? (soldOut ? "—" : "Gratis") : `S/ ${price}`}
             </span>
             {old && <span className="text-sm text-slate-500 line-through">S/ {old}</span>}
           </div>
